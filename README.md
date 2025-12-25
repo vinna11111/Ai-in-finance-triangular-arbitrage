@@ -6,7 +6,7 @@ Developed as part of the *AI in Finance Assignment*.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 - **Objective**: Detect triangular arbitrage opportunities in real-time and simulate execution.  
 - **Currency Universe**: USD, EUR, JPY, GBP, AUD, CAD, CHF, NZD, CNH, SEK.  
 - **Core Features**:
